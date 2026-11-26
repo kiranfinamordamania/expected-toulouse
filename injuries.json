@@ -1,9 +1,3 @@
 {
-  "injuries": [
-    {
-      "player": "Boyce",
-      "type": "Broken foot",
-      "returnDate": "2027-02-14"
-    }
-  ]
+  "injuries": []
 }

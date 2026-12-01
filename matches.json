@@ -3,6 +3,22 @@
     {
       "term": 1,
       "competition": "league",
+      "week": 7,
+      "team": 0,
+      "opponent": 4,
+      "opponentName": "Sidwell Street Sharks",
+      "goals": [],
+      "lineup": [
+        "Zach",
+        "Potter",
+        "Will",
+        "Luca",
+        "Matty"
+      ]
+    },
+    {
+      "term": 1,
+      "competition": "league",
       "week": 6,
       "team": 3,
       "opponent": 5,

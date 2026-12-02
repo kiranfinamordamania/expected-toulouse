@@ -1,35 +1,69 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB" data-type="service" data-motion>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#261338">
+  <meta name="theme-color" content="#f4f0e8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
   <meta name="description" content="Goals, assists and clean sheets for the Expected Toulouse five-a-side squad.">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
   <title>Expected Toulouse · Match Stats</title>
   <link rel="icon" href="./expected-toulouse-crest.png" type="image/png">
   <link rel="stylesheet" href="./styles.css?v=goal-difference-1">
+  <link rel="stylesheet" href="./taste-assets/motion.css">
+  <link rel="stylesheet" href="./programme.css?v=squad-montage-1">
+  <script src="./taste-assets/entrance.js"></script>
+  <script src="./taste-assets/motion.js" type="module"></script>
   <script src="./stats.js?v=james-number-16" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to match stats</a>
   <header class="masthead">
-    <div class="masthead-inner wrap">
-      <div class="club-heading">
-        <img class="crest" src="./expected-toulouse-crest.png" alt="" width="320" height="320">
-        <h1>Expected <br>Toulouse</h1>
+    <div class="wrap club-bar">
+      <div class="club-signature">
+        <img class="crest" src="./expected-toulouse-crest.png" alt="" width="48" height="48">
+        <span>Expected Toulouse</span>
       </div>
+      <span class="club-season">2026/27 Season</span>
+    </div>
+    <div class="wrap hero hero-inner" data-enter>
+      <div class="hero-copy">
+        <p class="club-context">University of Exeter · Five-a-side</p>
+        <h1>Expected<br>Toulouse<span aria-hidden="true">.</span></h1>
+        <a class="hero-link" href="#main-content">Explore match stats <span aria-hidden="true">↓</span></a>
+      </div>
+      <ul class="squad-montage" aria-label="Expected Toulouse player portraits" data-enter-media data-visual>
+        <li><div class="squad-montage__frame"><img src="./photos/zach.webp" alt="Zach" width="480" height="327" data-source="client" data-subject="Zach"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/billy.webp" alt="Billy" width="480" height="287" data-source="client" data-subject="Billy"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/matty.webp" alt="Matty" width="384" height="480" data-source="client" data-subject="Matty"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/boyce.webp" alt="Boyce" width="480" height="268" data-source="client" data-subject="Boyce"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/kiran.webp" alt="Kiran" width="480" height="320" data-source="client" data-subject="Kiran"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/luca.webp" alt="Luca" width="480" height="272" data-source="client" data-subject="Luca"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/ben-2.webp" alt="Ben 2" width="270" height="480" data-source="client" data-subject="Ben 2"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/potter.webp" alt="Potter" width="480" height="477" data-source="client" data-subject="Potter"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/james.webp" alt="James" width="480" height="295" data-source="client" data-subject="James"></div></li>
+        <li><div class="squad-montage__frame"><img src="./photos/will.webp" alt="Will" width="438" height="480" data-source="client" data-subject="Will"></div></li>
+        <li class="squad-montage__forever">
+          <div class="squad-montage__frame"><img src="./photos/ben-1.webp" alt="Ben 1" width="270" height="480" data-source="client" data-subject="Ben 1"></div>
+          <div class="squad-montage__number"><span>Forever</span><strong>#9</strong></div>
+        </li>
+      </ul>
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap" id="main-content" tabindex="-1">
     <section class="season-overview" aria-label="Team totals and leaders">
-      <div class="season-filter">
-        <label for="term-filter">Stats period</label>
-        <select id="term-filter">
-          <option value="">All stats</option>
-          <option value="1">Term 1</option>
-          <option value="2">Term 2</option>
-        </select>
+      <div class="overview-heading">
+        <h2>Season numbers</h2>
+        <div class="season-filter">
+          <label for="term-filter">Stats period</label>
+          <select id="term-filter" aria-label="Stats period">
+            <option value="">All stats</option>
+            <option value="1">Term 1</option>
+            <option value="2">Term 2</option>
+          </select>
+        </div>
       </div>
       <dl class="stats-strip">
         <div class="stat" id="team-points-stat" hidden><dt>Points</dt><dd id="team-points">0</dd></div>
@@ -180,6 +214,12 @@
       <p class="save-note">Saved matches are public and visible across browsers.</p>
     </section>
   </main>
+
+  <footer class="programme-footer">
+    <div class="wrap">
+      <strong>Expected Toulouse</strong>
+    </div>
+  </footer>
 
   <dialog id="profile-dialog" aria-labelledby="profile-title">
     <div class="profile-heading">
